@@ -1,0 +1,129 @@
+# TENET Theme v0.0.1 - laboratorio isolado
+# Entidades simuladas; nenhum dispositivo fisico e acionado.
+input_boolean:
+  tenet_test_sala:
+    name: TENET TEST Sala
+    initial: true
+  tenet_test_quarto:
+    name: TENET TEST Quarto
+    initial: false
+  tenet_test_ac:
+    name: TENET TEST AC virtual
+    initial: false
+  tenet_test_janela:
+    name: TENET TEST Janela aberta
+    initial: true
+  tenet_test_camera_online:
+    name: TENET TEST Camera online
+    initial: false
+input_number:
+  tenet_test_brilho:
+    name: Brilho simulado
+    min: 1
+    max: 255
+    step: 1
+    initial: 160
+    mode: slider
+  tenet_test_temperatura:
+    name: Temperatura simulada
+    min: 16
+    max: 35
+    step: 0.5
+    initial: 25.5
+    unit_of_measurement: "°C"
+    mode: slider
+  tenet_test_consumo:
+    name: Consumo simulado
+    min: 0
+    max: 10
+    step: 0.01
+    initial: 4.82
+    unit_of_measurement: kWh
+    mode: slider
+input_select:
+  tenet_test_cena:
+    name: Cena simulada
+    options:
+      - Normal
+      - Relaxar
+      - Noite
+    initial: Normal
+template:
+  - light:
+      - name: Iluminação da sala (teste)
+        unique_id: tenet_test_light_sala
+        default_entity_id: light.tenet_test_sala
+        state: "{{ is_state('input_boolean.tenet_test_sala', 'on') }}"
+        level: "{{ states('input_number.tenet_test_brilho') | int(160) }}"
+        turn_on:
+          action: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.tenet_test_sala
+        turn_off:
+          action: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.tenet_test_sala
+        set_level:
+          - action: input_number.set_value
+            target:
+              entity_id: input_number.tenet_test_brilho
+            data:
+              value: "{{ brightness }}"
+          - action: input_boolean.turn_on
+            target:
+              entity_id: input_boolean.tenet_test_sala
+      - name: Iluminação do quarto (teste)
+        unique_id: tenet_test_light_quarto
+        default_entity_id: light.tenet_test_quarto
+        state: "{{ is_state('input_boolean.tenet_test_quarto', 'on') }}"
+        turn_on:
+          action: input_boolean.turn_on
+          target:
+            entity_id: input_boolean.tenet_test_quarto
+        turn_off:
+          action: input_boolean.turn_off
+          target:
+            entity_id: input_boolean.tenet_test_quarto
+    sensor:
+      - name: Temperatura (teste)
+        unique_id: tenet_test_sensor_temperatura
+        default_entity_id: sensor.tenet_test_temperatura
+        device_class: temperature
+        unit_of_measurement: "°C"
+        state_class: measurement
+        state: "{{ states('input_number.tenet_test_temperatura') | float(25.5) }}"
+      - name: Consumo (teste)
+        unique_id: tenet_test_sensor_consumo
+        default_entity_id: sensor.tenet_test_consumo
+        unit_of_measurement: kWh
+        device_class: energy
+        state: "{{ states('input_number.tenet_test_consumo') | float(4.82) }}"
+      - name: Câmera externa (teste)
+        unique_id: tenet_test_sensor_camera
+        default_entity_id: sensor.tenet_test_camera
+        icon: mdi:cctv
+        availability: "{{ is_state('input_boolean.tenet_test_camera_online', 'on') }}"
+        state: "Online"
+    binary_sensor:
+      - name: Porta de entrada (teste)
+        unique_id: tenet_test_binary_porta
+        default_entity_id: binary_sensor.tenet_test_porta
+        device_class: door
+        state: "{{ false }}"
+      - name: Janela (teste)
+        unique_id: tenet_test_binary_janela
+        default_entity_id: binary_sensor.tenet_test_janela
+        device_class: window
+        state: "{{ is_state('input_boolean.tenet_test_janela', 'on') }}"
+climate:
+  - platform: generic_thermostat
+    name: TENET Teste Climatizacao
+    unique_id: tenet_test_climate
+    heater: input_boolean.tenet_test_ac
+    target_sensor: sensor.tenet_test_temperatura
+    ac_mode: true
+    min_temp: 16
+    max_temp: 30
+    target_temp: 23
+    initial_hvac_mode: "cool"
+    target_temp_step: 0.5
