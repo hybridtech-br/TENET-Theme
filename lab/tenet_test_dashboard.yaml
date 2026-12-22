@@ -20,7 +20,7 @@ views:
             name: Temperatura
           - type: tile
             entity: sensor.tenet_test_consumo
-            name: Consumo simulado
+            name: Consumo
           - type: gauge
             entity: sensor.tenet_test_temperatura
             name: Temperatura
@@ -38,20 +38,30 @@ views:
             icon: mdi:lightbulb-group-outline
           - type: tile
             entity: light.tenet_test_sala
-            name: Iluminação da sala
+            name: Luz da sala
             features:
               - type: light-brightness
           - type: tile
             entity: light.tenet_test_quarto
-            name: Iluminação do quarto
+            name: Luz do quarto
           - type: thermostat
             entity: climate.tenet_teste_climatizacao
             name: Climatização
-          - type: entities
-            title: Preferências
-            entities:
-              - entity: input_select.tenet_test_cena
-              - entity: input_number.tenet_test_temperatura
+          - type: tile
+            entity: input_select.tenet_test_cena
+            name: Cena
+            features:
+              - type: select-options
+            grid_options:
+              columns: 12
+          - type: tile
+            entity: input_number.tenet_test_temperatura
+            name: Temp. simulada
+            features:
+              - type: numeric-input
+                style: slider
+            grid_options:
+              columns: 12
       - type: grid
         cards:
           - type: heading
@@ -82,15 +92,45 @@ views:
         cards:
           - type: heading
             heading: Simular estados
+          - type: tile
+            entity: input_number.tenet_test_temperatura
+            name: Temperatura
+            features:
+              - type: numeric-input
+                style: slider
+            grid_options:
+              columns: 12
+          - type: tile
+            entity: input_number.tenet_test_consumo
+            name: Consumo
+            features:
+              - type: numeric-input
+                style: slider
+            grid_options:
+              columns: 12
+          - type: tile
+            entity: input_number.tenet_test_brilho
+            name: Brilho
+            features:
+              - type: numeric-input
+                style: slider
+            grid_options:
+              columns: 12
+          - type: tile
+            entity: input_select.tenet_test_cena
+            name: Cena
+            features:
+              - type: select-options
+            grid_options:
+              columns: 12
           - type: entities
-            title: Ajustes de laboratório
+            title: Estados simulados
+            show_header_toggle: false
             entities:
-              - input_number.tenet_test_temperatura
-              - input_number.tenet_test_consumo
-              - input_number.tenet_test_brilho
-              - input_select.tenet_test_cena
-              - input_boolean.tenet_test_janela
-              - input_boolean.tenet_test_camera_online
+              - entity: input_boolean.tenet_test_janela
+                name: Janela aberta
+              - entity: input_boolean.tenet_test_camera_online
+                name: Câmera online
           - type: button
             entity: light.tenet_test_sala
             name: Alternar luz da sala
@@ -101,14 +141,21 @@ views:
           - type: heading
             heading: Estados de referência
           - type: glance
+            columns: 2
             entities:
-              - light.tenet_test_sala
-              - light.tenet_test_quarto
-              - binary_sensor.tenet_test_janela
-              - sensor.tenet_test_camera
+              - entity: light.tenet_test_sala
+                name: Sala
+              - entity: light.tenet_test_quarto
+                name: Quarto
+              - entity: binary_sensor.tenet_test_janela
+                name: Janela
+              - entity: sensor.tenet_test_camera
+                name: Câmera
           - type: history-graph
             title: Temperatura e climatização
             hours_to_show: 2
             entities:
-              - sensor.tenet_test_temperatura
-              - climate.tenet_teste_climatizacao
+              - entity: sensor.tenet_test_temperatura
+                name: Ambiente
+              - entity: climate.tenet_teste_climatizacao
+                name: AC
