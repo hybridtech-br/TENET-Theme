@@ -6,5 +6,5 @@
 - Paleta, tipografia de interface, cartões, estados, indicadores e componentes nativos.
 - Validação no HA Core 2026.12.3, desktop e navegador de iPhone.
 - Laboratório separado, com revisão de responsividade para telas menores.
-- Manifesto HACS, instruções de instalação e desinstalação e licença MIT.
-- A publicação, instalação por HACS e testes em outras versões e plataformas ainda estão pendentes.
+- Manifesto `hacs.json` mantido para o Marketplace e validação do catálogo; instruções de instalação manual e pelo Marketplace, desinstalação e licença MIT.
+- A publicação, instalação pelo Marketplace e testes em outras versões e plataformas ainda estão pendentes.

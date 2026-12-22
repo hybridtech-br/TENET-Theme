@@ -1,26 +1,44 @@
 # Checklist de distribuição — v0.0.1
 
-**Status:** preparação privada; sem autorização para tornar o repositório público.
+**Status:** preparação privada; sem autorização para tornar o repositório público ou publicar uma release.
 
-- [x] Tema único em `themes/tenet.yaml`.
+## Empacotamento e documentação
+
+- [x] Tema único em `themes/tenet.yaml`, somente modo escuro.
 - [x] Validação de integridade, YAML e execução no HA Core 2026.12.3.
 - [x] Relatório de validação em desktop e navegador de iPhone.
-- [x] Metadados HACS na raiz; versão mínima conservadora 2026.12.3.
-- [x] Instruções de instalação manual, HACS (planejada) e desinstalação.
+- [x] Manifesto `hacs.json` na raiz, exigido também pelo Marketplace; nome TENET Theme e versão mínima conservadora 2026.12.3. Os campos legados são preservados para compatibilidade com HACS/validador. O Marketplace identifica o tema pelo conteúdo de `themes/`; o mínimo de versão é verificado para releases.
+- [x] Documentação PT-BR e EN atualizada para o Marketplace nativo (desde HA 2026.11), instalação manual e remoção.
+- [x] Link/badge oficial My Home Assistant; passos exclusivos do GitHub delimitados por marcadores de exclusão do README dentro do Marketplace (HA 2026.12+).
 - [x] Licença MIT aprovada pelo responsável.
-- [x] Revisar as três imagens demonstrativas: barras do navegador, endereço local e metadados retirados; pixels preservados no recorte.
-- [ ] Revisar os demais arquivos e configurações do repositório antes de torná-lo público.
-- [x] Adicionar capturas reais de desktop e iPhone ao README.
-- [ ] Após autorização para publicação, configurar a validação oficial HACS em repositório público, confirmar execução sem custo e verificar o resultado. Enquanto privado, não executar ações externas que acessem o conteúdo.
-- [ ] Testar instalação e desinstalação via HACS em ambiente limpo, sem cópias manuais duplicadas.
-- [ ] Obter autorização explícita para repositório público e publicação da pré-release v0.0.1.
-- [ ] Publicar release GitHub, após os checks requeridos.
-- [ ] Avaliar submissão ao catálogo padrão HACS: repositório público, descrição, tópicos, issues habilitadas, imagens, validação oficial e release.
+- [x] Capturas reais de desktop e iPhone no README, sem barras do navegador, endereço local ou metadados; modo escuro demonstrado.
+- [ ] Revisar todos os arquivos, histórico e configurações antes de tornar o repositório público.
+- [ ] Obter autorização explícita para mudança de visibilidade e publicação de pré-release v0.0.1.
 
-Documentação oficial:
-- https://www.hacs.dev/docs/publish/theme/
-- https://www.hacs.dev/docs/publish/start/
-- https://www.hacs.dev/docs/publish/action/
-- https://www.hacs.dev/docs/publish/include/
+## Validação da distribuição
 
-A pasta `lab/` não deve ser instalada no ambiente final: a distribuição HACS deve gerenciar exclusivamente o tema.
+- [ ] Após autorização e mudança para público, confirmar descrição, tópicos relevantes, Issues habilitadas e README correto.
+- [ ] Configurar o validador oficial `hacs/action` com categoria `theme`, sem ignorar verificações; confirmar execução gratuita e resultado aprovado. Não executar ações externas com acesso ao repositório enquanto privado.
+- [ ] Após os checks requeridos, publicar a pré-release GitHub v0.0.1. O Marketplace não acessa repositórios privados, mesmo com a conta GitHub conectada.
+- [ ] No HA-TENET, preservar backup da instalação manual fora do diretório de temas para evitar duplicidade. Não alterar a configuração do laboratório.
+- [ ] Testar o fluxo de Configurações → Marketplace → Adicionar a partir de link, com autenticação GitHub se solicitada; categoria Tema. Se necessário, habilitar a entidade de pré-releases do repositório e ativá-la.
+- [ ] Verificar instalação do YAML em `/config/themes/tenet/`, recarga automática, seleção TENET (Escuro), aparência e controles já validados; conferir a entidade de atualização do repositório.
+- [ ] Testar desinstalação pelo Marketplace, ausência de definição duplicada e preservação dos outros temas; restaurar backup manual se necessário.
+- [ ] Validar atualização quando houver uma segunda versão (não criar uma release fictícia para testar).
+
+## Catálogo comunitário (etapa posterior)
+
+- [ ] Após validação de distribuição e aprovação do responsável, publicar uma release estável completa (não apenas pré-release).
+- [ ] Confirmar os requisitos oficiais: repositório público, descrição, tópicos, Issues, README, manifesto, imagens e validação `hacs/action` aprovada sem exclusões.
+- [ ] Preparar fork pessoal de `hacs/default`, branch baseada em `master`, adicionar `hybridtech-br/TENET-Theme` em ordem alfabética à lista JSON `theme` e abrir PR preenchendo o checklist oficial. Aguardar revisão sem solicitar revisão manual; a inclusão pode levar meses.
+- [ ] Confirmar presença efetiva no catálogo antes de declarar o tema listado.
+
+## Referências oficiais
+
+- [Marketplace — instalação e uso](https://www.home-assistant.io/integrations/marketplace/)
+- [Publicar temas](https://contributors.home-assistant.io/marketplace/guides/themes/)
+- [Manifesto hacs.json](https://contributors.home-assistant.io/marketplace/reference/hacs-json/)
+- [Inclusão no catálogo](https://contributors.home-assistant.io/marketplace/guides/catalog/)
+- [Home Assistant 2026.11 — transição HACS para Marketplace](https://www.home-assistant.io/blog/2026/11/04/release-202611/)
+
+A pasta `lab/` é exclusiva do ambiente de desenvolvimento. A instalação via Marketplace deve gerenciar somente o tema. A meta de custo adicional permanece R$ 0,00.
