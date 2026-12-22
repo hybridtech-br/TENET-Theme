@@ -6,6 +6,16 @@ Tema escuro para Home Assistant desenvolvido pela **HYBRID Tecnologia Inteligent
 
 [Português](#português) · [English](#english)
 
+## Prévia / Preview
+
+![TENET Theme no dashboard de laboratório em desktop / TENET Theme on the desktop test dashboard](docs/images/tenet-desktop.webp)
+
+**Mobile (iPhone):** [Visão geral / Overview](docs/images/tenet-mobile.webp) · [Controles / Controls](docs/images/tenet-mobile-controls.webp).
+
+Capturas reais do protótipo escuro v0.0.1, com dados simulados; o dashboard demonstrativo não faz parte da instalação do tema. Apenas recortes para remover a interface do navegador. A captura de desktop antecede os refinamentos de layout móvel do laboratório.
+
+Actual screenshots of the v0.0.1 dark prototype with simulated data; the sample dashboard is not installed with the theme. Cropped to omit browser chrome. The desktop screenshot precedes the laboratory's mobile layout refinements.
+
 ## Português
 
 ### Características

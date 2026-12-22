@@ -8,8 +8,9 @@
 - [x] Metadados HACS na raiz; versão mínima conservadora 2026.12.3.
 - [x] Instruções de instalação manual, HACS (planejada) e desinstalação.
 - [x] Licença MIT aprovada pelo responsável.
-- [ ] Revisar arquivos e imagens para publicação (sem endereços locais, credenciais ou interfaces pessoais).
-- [ ] Adicionar imagens demonstrativas apropriadas ao README.
+- [x] Revisar as três imagens demonstrativas: barras do navegador, endereço local e metadados retirados; pixels preservados no recorte.
+- [ ] Revisar os demais arquivos e configurações do repositório antes de torná-lo público.
+- [x] Adicionar capturas reais de desktop e iPhone ao README.
 - [ ] Após autorização para publicação, configurar a validação oficial HACS em repositório público, confirmar execução sem custo e verificar o resultado. Enquanto privado, não executar ações externas que acessem o conteúdo.
 - [ ] Testar instalação e desinstalação via HACS em ambiente limpo, sem cópias manuais duplicadas.
 - [ ] Obter autorização explícita para repositório público e publicação da pré-release v0.0.1.
