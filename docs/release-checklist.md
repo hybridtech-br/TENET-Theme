@@ -1,6 +1,6 @@
 # Checklist de distribuição — v0.0.1 / v0.1.0
 
-**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 e versão estável v0.1.0 publicadas; instalação, atualização e remoção pelo Marketplace aprovadas no escopo do ambiente de testes; inclusão no catálogo pendente.
+**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 e versão estável v0.1.0 publicadas; instalação, atualização e remoção pelo Marketplace aprovadas no escopo do ambiente de testes; submissão ao catálogo realizada em 28/12/2026, aguardando validação e revisão dos mantenedores.
 
 ## Empacotamento e documentação
 
@@ -32,8 +32,9 @@
 ## Catálogo comunitário (etapa posterior)
 
 - [x] Após validação de instalação/remoção e aprovação do responsável, publicar uma release estável completa: [v0.1.0](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.1.0), após [validação oficial aprovada](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52372944788).
-- [ ] Confirmar os requisitos oficiais: repositório público, descrição, tópicos, Issues, README, manifesto, imagens e validação `hacs/action` aprovada sem exclusões.
-- [ ] Preparar fork pessoal de `hacs/default`, branch baseada em `master`, adicionar `hybridtech-br/TENET-Theme` em ordem alfabética à lista JSON `theme` e abrir PR preenchendo o checklist oficial. Aguardar revisão sem solicitar revisão manual; a inclusão pode levar meses.
+- [x] Confirmar os requisitos oficiais: repositório público, descrição, tópicos, Issues, README, manifesto, imagens e validação `hacs/action` aprovada sem exclusões.
+- [x] Preparar fork pessoal de `hacs/default`, branch baseada em `master`, adicionar `hybridtech-br/TENET-Theme` em ordem alfabética à lista JSON `theme` e abrir PR preenchendo o checklist oficial: [PR #17472](https://github.com/hacs/default/pull/17472). Alteração de uma linha, sem remoções, edição pelos mantenedores habilitada, sem solicitação manual de revisão.
+- [ ] Acompanhar os checks e a revisão dos mantenedores. A inclusão pode levar meses.
 - [ ] Confirmar presença efetiva no catálogo antes de declarar o tema listado.
 
 ## Referências oficiais

@@ -52,7 +52,7 @@ Para instalar:
 5. Abra o TENET Theme, confira a versão e selecione **Instalar**. Prefira a versão estável v0.1.0. Se necessário, use o menu de três pontos → **Instalar outra versão**. Pré-releases podem ser habilitadas na integração Marketplace.
 6. O Marketplace instala o tema em `/config/themes/tenet/` e recarrega os temas automaticamente. Abra seu perfil e selecione **TENET → Claro, Escuro ou Auto**.
 
-O projeto ainda não está no catálogo comunitário; não há necessidade de aguardar sua inclusão para instalar a partir do link. Veja a [documentação oficial](https://www.home-assistant.io/integrations/marketplace/).
+A [solicitação de inclusão no catálogo comunitário](https://github.com/hacs/default/pull/17472) foi enviada e aguarda análise; não há necessidade de aguardar sua inclusão para instalar a partir do link. Veja a [documentação oficial](https://www.home-assistant.io/integrations/marketplace/).
 
 ### Instalação manual
 1. Faça backup da configuração. Crie o diretório `themes` se necessário.
@@ -93,7 +93,7 @@ To install:
 5. Open TENET Theme, review the version and select **Install**. Prefer stable v0.1.0. If needed, use the three-dot menu → **Install another version**. Pre-releases can be enabled in Marketplace device settings.
 6. Marketplace installs to `/config/themes/tenet/` and reloads themes automatically. Select **TENET → Light, Dark or Auto** in your profile.
 
-This project is not in the community catalog yet; installation from the repository link is available. See the [official documentation](https://www.home-assistant.io/integrations/marketplace/).
+The [community catalog submission](https://github.com/hacs/default/pull/17472) is awaiting review; installation from the repository link is available. See the [official documentation](https://www.home-assistant.io/integrations/marketplace/).
 
 ### Manual install
 1. Back up your configuration and enable themes by merging `themes: !include_dir_merge_named themes` into the `frontend:` section of `configuration.yaml`. Do not duplicate the section.
