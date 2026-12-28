@@ -1,8 +1,8 @@
 # TENET Theme
 
-Tema escuro para Home Assistant desenvolvido pela **HYBRID Tecnologia Inteligente**.
+Tema claro e escuro para Home Assistant desenvolvido pela **HYBRID Tecnologia Inteligente**.
 
-**v0.0.1 — protótipo escuro validado no ambiente de testes; publicação em preparação.**
+**v0.0.1 — modos claro, escuro e automático validados no ambiente de testes; publicação em preparação.**
 
 [Português](#português) · [English](#english)
 
@@ -19,13 +19,14 @@ Actual screenshots of the v0.0.1 dark prototype with simulated data; the sample 
 ## Português
 
 ### Características
-- Fundo azul-marinho escuro, cartões discretos e destaques azuis.
+- Modo escuro azul-marinho e modo claro com fundo azul-claro suave, cartões brancos e destaques azuis.
+- Modo automático acompanha a preferência de aparência do sistema.
 - Estilo aplicado por variáveis nativas de tema do Home Assistant.
 - Sem cartão personalizado, JavaScript, fonte externa ou dependência adicional.
 - O tema modifica a aparência, não cria dashboards ou dispositivos.
 
 ### Compatibilidade
-Validado no Home Assistant Core 2026.12.3 em navegador de desktop e de iPhone. Essa é a versão mínima conservadora declarada para distribuição inicial; versões anteriores, Android, aplicativo nativo e outros cenários ainda não foram validados. Apenas modo escuro nesta versão.
+Validado no Home Assistant Core 2026.12.3 em navegador de desktop e de iPhone. Essa é a versão mínima conservadora declarada para distribuição inicial; versões anteriores, Android, aplicativo nativo e outros cenários ainda não foram validados. Modos Claro, Escuro e Auto; a alternância automática foi confirmada no Windows.
 
 <!-- ha-marketplace:exclude-start -->
 ### Instalação pelo Marketplace (planejada)
@@ -41,7 +42,7 @@ Após publicação e validação da distribuição:
 3. Informe `https://github.com/hybridtech-br/TENET-Theme`. Se necessário, selecione o tipo **Tema (Theme)**.
 4. Antes de instalar, se houver uma instalação manual anterior, faça backup e mova sua cópia de `tenet.yaml` para fora de `themes/` para não duplicar o tema. Mantenha a configuração de temas habilitada conforme abaixo.
 5. Abra o TENET Theme, confira a versão e selecione **Instalar**. Em uma instalação de pré-release, habilite a entidade de pré-releases do repositório no dispositivo correspondente da integração Marketplace, se necessário.
-6. O Marketplace instala o tema em `/config/themes/tenet/` e recarrega os temas automaticamente. Abra seu perfil e selecione **TENET → Escuro**.
+6. O Marketplace instala o tema em `/config/themes/tenet/` e recarrega os temas automaticamente. Abra seu perfil e selecione **TENET → Claro, Escuro ou Auto**.
 
 A instalação pelo Marketplace ainda não foi testada; o projeto não está no catálogo comunitário. Veja a [documentação oficial](https://www.home-assistant.io/integrations/marketplace/).
 
@@ -56,7 +57,7 @@ A instalação pelo Marketplace ainda não foi testada; o projeto não está no 
 3. Copie [tenet.yaml](themes/tenet.yaml) para `/config/themes/tenet.yaml` (ou para o diretório equivalente de configuração).
 4. Valide a configuração. Se adicionou a seção `frontend` ou alterou a configuração principal, reinicie o Core quando for seguro.
 5. Nas Ferramentas de desenvolvedor → Ações, execute `frontend.reload_themes`.
-6. Abra o perfil de usuário e selecione **TENET → Escuro**.
+6. Abra o perfil de usuário e selecione **TENET → Claro, Escuro ou Auto**.
 
 ### Desinstalação
 
@@ -66,9 +67,9 @@ Selecione outro tema no perfil. Se instalado pelo Marketplace, abra a aba **Inst
 
 ## English
 
-TENET is a native dark theme for Home Assistant, developed by **HYBRID Tecnologia Inteligente**. It changes the UI appearance without creating dashboards or entities and has no custom card, external font, or JavaScript dependency.
+TENET is a native light and dark theme for Home Assistant, developed by **HYBRID Tecnologia Inteligente**. It changes the UI appearance without creating dashboards or entities and has no custom card, external font, or JavaScript dependency.
 
-**v0.0.1** was validated on Home Assistant Core 2026.12.3 in desktop and iPhone web browsers. Earlier releases, Android and native mobile apps have not been tested. Dark mode only.
+**v0.0.1** was validated on Home Assistant Core 2026.12.3 in desktop and iPhone web browsers. Earlier releases, Android and native mobile apps have not been tested. Light and dark modes; automatic switching was confirmed on Windows.
 
 <!-- ha-marketplace:exclude-start -->
 ### Marketplace install (planned)
@@ -82,7 +83,7 @@ After publication and distribution validation:
 3. Enter `https://github.com/hybridtech-br/TENET-Theme`; choose **Theme** if prompted.
 4. Back up and move any previous manual TENET theme outside the `themes/` directory to avoid duplicate definitions. Keep theme support enabled as described below.
 5. Open TENET Theme, review the version and select **Install**. For a pre-release, enable the repository's pre-release switch in its Marketplace device settings if necessary.
-6. Marketplace installs to `/config/themes/tenet/` and reloads themes automatically. Select **TENET → Dark** in your profile.
+6. Marketplace installs to `/config/themes/tenet/` and reloads themes automatically. Select **TENET → Light, Dark or Auto** in your profile.
 
 Marketplace installation has not yet been verified, and this project is not in the community catalog. See the [official documentation](https://www.home-assistant.io/integrations/marketplace/).
 

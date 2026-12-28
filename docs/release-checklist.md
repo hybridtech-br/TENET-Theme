@@ -4,14 +4,16 @@
 
 ## Empacotamento e documentação
 
-- [x] Tema único em `themes/tenet.yaml`, somente modo escuro.
+- [x] Tema único em `themes/tenet.yaml`, modos claro e escuro nativos, com opção automática.
 - [x] Validação de integridade, YAML e execução no HA Core 2026.12.3.
-- [x] Relatório de validação em desktop e navegador de iPhone.
+- [x] Relatório de validação em desktop e navegador de iPhone (ambos os modos); Auto confirmado no Windows.
+- [x] Correção visual do contraste do sensor de janela aberta no modo claro (desktop).
 - [x] Manifesto `hacs.json` na raiz, exigido também pelo Marketplace; nome TENET Theme e versão mínima conservadora 2026.12.3. Os campos legados são preservados para compatibilidade com HACS/validador. O Marketplace identifica o tema pelo conteúdo de `themes/`; o mínimo de versão é verificado para releases.
 - [x] Documentação PT-BR e EN atualizada para o Marketplace nativo (desde HA 2026.11), instalação manual e remoção.
 - [x] Link/badge oficial My Home Assistant; passos exclusivos do GitHub delimitados por marcadores de exclusão do README dentro do Marketplace (HA 2026.12+).
 - [x] Licença MIT aprovada pelo responsável.
 - [x] Capturas reais de desktop e iPhone no README, sem barras do navegador, endereço local ou metadados; modo escuro demonstrado.
+- [ ] Selecionar e recortar capturas reais do modo claro para o README, sem endereço local, barras ou metadados; não simular a aparência.
 - [ ] Revisar todos os arquivos, histórico e configurações antes de tornar o repositório público.
 - [ ] Obter autorização explícita para mudança de visibilidade e publicação de pré-release v0.0.1.
 
@@ -22,7 +24,7 @@
 - [ ] Após os checks requeridos, publicar a pré-release GitHub v0.0.1. O Marketplace não acessa repositórios privados, mesmo com a conta GitHub conectada.
 - [ ] No HA-TENET, preservar backup da instalação manual fora do diretório de temas para evitar duplicidade. Não alterar a configuração do laboratório.
 - [ ] Testar o fluxo de Configurações → Marketplace → Adicionar a partir de link, com autenticação GitHub se solicitada; categoria Tema. Se necessário, habilitar a entidade de pré-releases do repositório e ativá-la.
-- [ ] Verificar instalação do YAML em `/config/themes/tenet/`, recarga automática, seleção TENET (Escuro), aparência e controles já validados; conferir a entidade de atualização do repositório.
+- [ ] Verificar instalação do YAML em `/config/themes/tenet/`, recarga automática, seleção TENET (Claro, Escuro e Auto), aparência e controles já validados; conferir a entidade de atualização do repositório.
 - [ ] Testar desinstalação pelo Marketplace, ausência de definição duplicada e preservação dos outros temas; restaurar backup manual se necessário.
 - [ ] Validar atualização quando houver uma segunda versão (não criar uma release fictícia para testar).
 

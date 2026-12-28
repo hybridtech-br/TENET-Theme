@@ -1,10 +1,11 @@
 # Changelog
 
-## v0.0.1 — pré-release em preparação (2026-12-22)
+## v0.0.1 — pré-release em preparação (2026-12-22 a 2026-12-28)
 
-- Tema escuro nativo TENET, sem dependências adicionais.
+- Tema nativo TENET com modos claro, escuro e automático, sem dependências adicionais; modo escuro original preservado.
+- Modo claro com paleta de alto contraste e ajuste específico do sensor de janela aberta.
 - Paleta, tipografia de interface, cartões, estados, indicadores e componentes nativos.
-- Validação no HA Core 2026.12.3, desktop e navegador de iPhone.
+- Validação no HA Core 2026.12.3, desktop e navegador de iPhone; alternância automática confirmada no Windows.
 - Laboratório separado, com revisão de responsividade para telas menores.
 - Manifesto `hacs.json` mantido para o Marketplace e validação do catálogo; instruções de instalação manual e pelo Marketplace, desinstalação e licença MIT.
 - A publicação, instalação pelo Marketplace e testes em outras versões e plataformas ainda estão pendentes.
