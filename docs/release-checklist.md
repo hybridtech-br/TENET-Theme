@@ -1,6 +1,6 @@
 # Checklist de distribuição — v0.0.1
 
-**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 autorizada, aguardando validação oficial.
+**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 publicada em 28/12/2026; instalação e remoção pelo Marketplace pendentes.
 
 ## Empacotamento e documentação
 
@@ -21,8 +21,8 @@
 ## Validação da distribuição
 
 - [x] Após autorização e mudança para público, confirmar descrição, tópicos relevantes, Issues habilitadas e README correto (descrição corporativa, tópico `home-assistant`, Issues habilitadas e licença MIT).
-- [ ] Configurar o validador oficial `hacs/action` com categoria `theme`, sem ignorar verificações; confirmar execução gratuita e resultado aprovado. Não executar ações externas com acesso ao repositório enquanto privado.
-- [ ] Após os checks requeridos, publicar a pré-release GitHub v0.0.1. O Marketplace não acessa repositórios privados, mesmo com a conta GitHub conectada.
+- [x] Configurar o validador oficial `hacs/action` com categoria `theme`, sem ignorar verificações; confirmar execução gratuita e resultado aprovado. Não foram executadas ações externas no repositório privado. [Execução aprovada](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52366718321), sem `ignore`, em executor padrão público.
+- [x] Após os checks requeridos, publicar a [pré-release GitHub v0.0.1](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.0.1). O Marketplace não acessa repositórios privados, mesmo com a conta GitHub conectada.
 - [ ] No HA-TENET, preservar backup da instalação manual fora do diretório de temas para evitar duplicidade. Não alterar a configuração do laboratório.
 - [ ] Testar o fluxo de Configurações → Marketplace → Adicionar a partir de link, com autenticação GitHub se solicitada; categoria Tema. Se necessário, habilitar a entidade de pré-releases do repositório e ativá-la.
 - [ ] Verificar instalação do YAML em `/config/themes/tenet/`, recarga automática, seleção TENET (Claro, Escuro e Auto), aparência e controles já validados; conferir a entidade de atualização do repositório.

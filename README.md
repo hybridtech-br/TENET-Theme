@@ -2,7 +2,7 @@
 
 Tema claro e escuro para Home Assistant desenvolvido pela **HYBRID Tecnologia Inteligente**.
 
-**v0.0.1 — modos claro, escuro e automático validados no ambiente de testes; publicação em preparação.**
+**v0.0.1 — modos claro, escuro e automático validados no ambiente de testes; [pré-release publicada](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.0.1); instalação pelo Marketplace em validação.**
 
 [Português](#português) · [English](#english)
 
@@ -39,9 +39,9 @@ Validado no Home Assistant Core 2026.12.3 em navegador de desktop e de iPhone. E
 <!-- ha-marketplace:exclude-start -->
 ### Instalação pelo Marketplace (planejada)
 
-O Marketplace é nativo do Home Assistant desde 2026.11; não instale o HACS separadamente. O repositório é público. A distribuição inicial está em preparação; a pré-release ainda não foi publicada.
+O Marketplace é nativo do Home Assistant desde 2026.11; não instale o HACS separadamente. O repositório é público e a [pré-release v0.0.1](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.0.1) passou no [validador oficial](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52366718321). A instalação pelo Marketplace ainda não foi testada.
 
-Após a publicação da pré-release, para validar a distribuição:
+Para instalar a pré-release e validar a distribuição:
 
 [![Abrir no Marketplace / Open in Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=hybridtech-br&repository=TENET-Theme&category=theme)
 
@@ -82,9 +82,9 @@ TENET is a native light and dark theme for Home Assistant, developed by **HYBRID
 <!-- ha-marketplace:exclude-start -->
 ### Marketplace install (planned)
 
-Marketplace is built into Home Assistant since 2026.11; no separate HACS installation is required. This repository is public. Initial distribution is being prepared; the pre-release has not been published yet.
+Marketplace is built into Home Assistant since 2026.11; no separate HACS installation is required. This repository is public. The [v0.0.1 pre-release](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.0.1) passed the [official validation action](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52366718321). Marketplace installation has not yet been tested.
 
-After the pre-release is published, to validate distribution:
+To install the pre-release and validate distribution:
 
 1. As an administrator, go to **Settings → Marketplace → Add from link**.
 2. Connect GitHub using device authorization if prompted, and review the Marketplace notice.

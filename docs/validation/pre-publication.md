@@ -28,3 +28,7 @@ Não houve alteração de visibilidade, publicação de release ou execução de
 ## Atualização de publicação — 28/12/2026
 
 O responsável autorizou a exposição do histórico, a mudança de visibilidade e a publicação da pré-release v0.0.1. O repositório foi tornado público e o tópico `home-assistant` foi adicionado. A descrição, Issues e licença MIT foram reconfirmadas. A validação oficial e a pré-release permanecem pendentes; a inclusão no catálogo será uma etapa posterior.
+
+## Resultado da distribuição inicial — 28/12/2026
+
+A [validação oficial de tema](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52366718321) terminou com sucesso, sem verificações ignoradas. A [pré-release v0.0.1](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.0.1) foi publicada e a tag aponta para o commit validado `1d71a3fb9c99a43fdb76b90c61214b317f26dce2`. O YAML do tema é idêntico ao arquivo testado. A instalação e a remoção via Marketplace ainda precisam de validação no HA-TENET; não houve submissão ao catálogo.
