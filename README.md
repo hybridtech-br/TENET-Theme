@@ -39,9 +39,9 @@ Validado no Home Assistant Core 2026.12.3 em navegador de desktop e de iPhone. E
 <!-- ha-marketplace:exclude-start -->
 ### Instalação pelo Marketplace (planejada)
 
-O Marketplace é nativo do Home Assistant desde 2026.11; não instale o HACS separadamente. O repositório ainda é privado: o Marketplace só acessa repositórios públicos, mesmo com GitHub conectado.
+O Marketplace é nativo do Home Assistant desde 2026.11; não instale o HACS separadamente. O repositório é público. A distribuição inicial está em preparação; a pré-release ainda não foi publicada.
 
-Após publicação e validação da distribuição:
+Após a publicação da pré-release, para validar a distribuição:
 
 [![Abrir no Marketplace / Open in Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=hybridtech-br&repository=TENET-Theme&category=theme)
 
@@ -82,9 +82,9 @@ TENET is a native light and dark theme for Home Assistant, developed by **HYBRID
 <!-- ha-marketplace:exclude-start -->
 ### Marketplace install (planned)
 
-Marketplace is built into Home Assistant since 2026.11; no separate HACS installation is required. This repository is still private and Marketplace accepts only public repositories, even with a GitHub connection.
+Marketplace is built into Home Assistant since 2026.11; no separate HACS installation is required. This repository is public. Initial distribution is being prepared; the pre-release has not been published yet.
 
-After publication and distribution validation:
+After the pre-release is published, to validate distribution:
 
 1. As an administrator, go to **Settings → Marketplace → Add from link**.
 2. Connect GitHub using device authorization if prompted, and review the Marketplace notice.

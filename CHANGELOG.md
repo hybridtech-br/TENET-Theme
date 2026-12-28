@@ -8,4 +8,4 @@
 - Validação no HA Core 2026.12.3, desktop e navegador de iPhone; alternância automática confirmada no Windows.
 - Laboratório separado, com revisão de responsividade para telas menores.
 - Manifesto `hacs.json` mantido para o Marketplace e validação do catálogo; instruções de instalação manual e pelo Marketplace, desinstalação e licença MIT.
-- A publicação, instalação pelo Marketplace e testes em outras versões e plataformas ainda estão pendentes.
+- Repositório público desde 28/12/2026. A publicação da pré-release, instalação pelo Marketplace e testes em outras versões e plataformas ainda estão pendentes.

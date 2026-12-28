@@ -24,3 +24,7 @@
 5. Solicitar inclusão no catálogo somente após preencher os requisitos oficiais e obter autorização correspondente.
 
 Não houve alteração de visibilidade, publicação de release ou execução de ações externas no repositório privado.
+
+## Atualização de publicação — 28/12/2026
+
+O responsável autorizou a exposição do histórico, a mudança de visibilidade e a publicação da pré-release v0.0.1. O repositório foi tornado público e o tópico `home-assistant` foi adicionado. A descrição, Issues e licença MIT foram reconfirmadas. A validação oficial e a pré-release permanecem pendentes; a inclusão no catálogo será uma etapa posterior.

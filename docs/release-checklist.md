@@ -1,6 +1,6 @@
 # Checklist de distribuição — v0.0.1
 
-**Status:** preparação privada; sem autorização para tornar o repositório público ou publicar uma release.
+**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 autorizada, aguardando validação oficial.
 
 ## Empacotamento e documentação
 
@@ -15,12 +15,12 @@
 - [x] Capturas reais de desktop e iPhone no README, sem barras do navegador, endereço local ou metadados; modo escuro demonstrado.
 - [x] Capturas reais do modo claro para o README: desktop e dois recortes do iPhone, sem endereço local, barras do navegador ou metadados pessoais; pixels dos recortes preservados.
 - [x] Revisão inicial dos arquivos textuais atuais e históricos, inventário de imagens, configuração de visibilidade, licença e autoria. Consulte [revisão pré-publicação](validation/pre-publication.md).
-- [ ] Confirmar que o responsável aceita a exposição dos metadados de autoria corporativa no histórico público e aprovar a revisão final antes de mudar a visibilidade.
-- [ ] Obter autorização explícita para mudança de visibilidade e publicação de pré-release v0.0.1.
+- [x] Confirmar que o responsável aceita a exposição dos metadados de autoria corporativa no histórico público e aprovar a revisão final antes de mudar a visibilidade.
+- [x] Obter autorização explícita para mudança de visibilidade e publicação de pré-release v0.0.1.
 
 ## Validação da distribuição
 
-- [ ] Após autorização e mudança para público, confirmar descrição, tópicos relevantes, Issues habilitadas e README correto.
+- [x] Após autorização e mudança para público, confirmar descrição, tópicos relevantes, Issues habilitadas e README correto (descrição corporativa, tópico `home-assistant`, Issues habilitadas e licença MIT).
 - [ ] Configurar o validador oficial `hacs/action` com categoria `theme`, sem ignorar verificações; confirmar execução gratuita e resultado aprovado. Não executar ações externas com acesso ao repositório enquanto privado.
 - [ ] Após os checks requeridos, publicar a pré-release GitHub v0.0.1. O Marketplace não acessa repositórios privados, mesmo com a conta GitHub conectada.
 - [ ] No HA-TENET, preservar backup da instalação manual fora do diretório de temas para evitar duplicidade. Não alterar a configuração do laboratório.
