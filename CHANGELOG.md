@@ -8,4 +8,4 @@
 - Validação no HA Core 2026.12.3, desktop e navegador de iPhone; alternância automática confirmada no Windows.
 - Laboratório separado, com revisão de responsividade para telas menores.
 - Manifesto `hacs.json` mantido para o Marketplace e validação do catálogo; instruções de instalação manual e pelo Marketplace, desinstalação e licença MIT.
-- Repositório público desde 28/12/2026. Pré-release publicada após [validação oficial aprovada](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52366718321). Instalação pelo Marketplace e testes em outras versões e plataformas ainda estão pendentes.
+- Repositório público desde 28/12/2026. Pré-release publicada após [validação oficial aprovada](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52366718321). Instalação e desinstalação da pré-release pelo Marketplace aprovadas no Core 2026.12.3, com integridade do YAML, confirmação visual Claro/Escuro, backup e laboratório preservados. Atualização para uma nova release e testes em outras versões e plataformas ainda pendentes.

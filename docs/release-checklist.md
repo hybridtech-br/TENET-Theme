@@ -1,6 +1,6 @@
 # Checklist de distribuição — v0.0.1
 
-**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 publicada em 28/12/2026; instalação e remoção pelo Marketplace pendentes.
+**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 publicada em 28/12/2026; instalação e remoção pelo Marketplace aprovadas no ambiente de testes; versão estável e inclusão no catálogo pendentes.
 
 ## Empacotamento e documentação
 
@@ -23,10 +23,10 @@
 - [x] Após autorização e mudança para público, confirmar descrição, tópicos relevantes, Issues habilitadas e README correto (descrição corporativa, tópico `home-assistant`, Issues habilitadas e licença MIT).
 - [x] Configurar o validador oficial `hacs/action` com categoria `theme`, sem ignorar verificações; confirmar execução gratuita e resultado aprovado. Não foram executadas ações externas no repositório privado. [Execução aprovada](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52366718321), sem `ignore`, em executor padrão público.
 - [x] Após os checks requeridos, publicar a [pré-release GitHub v0.0.1](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.0.1). O Marketplace não acessa repositórios privados, mesmo com a conta GitHub conectada.
-- [ ] No HA-TENET, preservar backup da instalação manual fora do diretório de temas para evitar duplicidade. Não alterar a configuração do laboratório.
-- [ ] Testar o fluxo de Configurações → Marketplace → Adicionar a partir de link, com autenticação GitHub se solicitada; categoria Tema. Se necessário, habilitar a entidade de pré-releases do repositório e ativá-la.
-- [ ] Verificar instalação do YAML em `/config/themes/tenet/`, recarga automática, seleção TENET (Claro, Escuro e Auto), aparência e controles já validados; conferir a entidade de atualização do repositório.
-- [ ] Testar desinstalação pelo Marketplace, ausência de definição duplicada e preservação dos outros temas; restaurar backup manual se necessário.
+- [x] No HA-TENET, preservar backup da instalação manual fora do diretório de temas para evitar duplicidade. Não alterar a configuração do laboratório.
+- [x] Testar o fluxo de Configurações → Marketplace → Adicionar a partir de link, com autenticação GitHub se solicitada; categoria Tema. A versão v0.0.1 apareceu em Instalar outra versão, sem precisar habilitar o seletor de pré-releases.
+- [x] Verificar instalação do YAML em `/config/themes/tenet/`, recarga, seleção TENET Claro e Escuro, aparência e notificação de atualização. Auto confirmado na etapa manual anterior; não repetido após instalação (YAML idêntico).
+- [x] Testar desinstalação pelo Marketplace, ausência de duplicidade de `tenet.yaml`, preservação do backup e arquivos do laboratório e `ha core check`. Não foi necessário restaurar o tema manual; não foi feito inventário de outros temas.
 - [ ] Validar atualização quando houver uma segunda versão (não criar uma release fictícia para testar).
 
 ## Catálogo comunitário (etapa posterior)
