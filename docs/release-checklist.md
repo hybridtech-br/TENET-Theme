@@ -1,6 +1,6 @@
-# Checklist de distribuição — v0.0.1
+# Checklist de distribuição — v0.0.1 / v0.1.0
 
-**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 publicada em 28/12/2026; instalação e remoção pelo Marketplace aprovadas no ambiente de testes; versão estável e inclusão no catálogo pendentes.
+**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 publicada em 28/12/2026; instalação e remoção pelo Marketplace aprovadas no ambiente de testes; v0.1.0 estável autorizada pelo responsável; publicação condicionada ao resultado da validação oficial do commit final; inclusão no catálogo pendente.
 
 ## Empacotamento e documentação
 

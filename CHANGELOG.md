@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.0 — primeira versão estável (2026-12-28)
+
+- Consolidação da distribuição inicial após os testes de instalação e desinstalação da v0.0.1 via Marketplace.
+- YAML do tema idêntico ao homologado; nenhuma alteração de paleta, variáveis, dependências ou requisitos de versão.
+- README bilíngue, instruções de instalação estável e relatório de validação atualizados.
+- Licença MIT; Home Assistant Core 2026.12.3 ou posterior (versão mínima declarada; versões posteriores não foram individualmente testadas).
+- Atualização entre releases e inclusão no catálogo ainda pendentes no momento da preparação.
+
 ## v0.0.1 — pré-release publicada (2026-12-22 a 2026-12-28)
 
 - Tema nativo TENET com modos claro, escuro e automático, sem dependências adicionais; modo escuro original preservado.
