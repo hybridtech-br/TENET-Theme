@@ -8,13 +8,21 @@ Tema claro e escuro para Home Assistant desenvolvido pela **HYBRID Tecnologia In
 
 ## Prévia / Preview
 
+### Escuro / Dark
+
 ![TENET Theme no dashboard de laboratório em desktop / TENET Theme on the desktop test dashboard](docs/images/tenet-desktop.webp)
 
 **Mobile (iPhone):** [Visão geral / Overview](docs/images/tenet-mobile.webp) · [Controles / Controls](docs/images/tenet-mobile-controls.webp).
 
-Capturas reais do protótipo escuro v0.0.1, com dados simulados; o dashboard demonstrativo não faz parte da instalação do tema. Apenas recortes para remover a interface do navegador. A captura de desktop antecede os refinamentos de layout móvel do laboratório.
+### Claro / Light
 
-Actual screenshots of the v0.0.1 dark prototype with simulated data; the sample dashboard is not installed with the theme. Cropped to omit browser chrome. The desktop screenshot precedes the laboratory's mobile layout refinements.
+![TENET Theme claro no desktop / Light theme on desktop](docs/images/tenet-light-desktop.webp)
+
+**Mobile (iPhone):** [Visão geral / Overview](docs/images/tenet-light-mobile.png) · [Controles / Controls](docs/images/tenet-light-mobile-controls.png).
+
+Capturas reais da v0.0.1, com dados simulados; o dashboard demonstrativo não faz parte da instalação do tema. Recortes removem a interface do navegador. A captura escura de desktop antecede os refinamentos de layout móvel; as capturas claras de iPhone antecedem a correção específica do contraste da janela, que não aparece nesses recortes.
+
+Actual v0.0.1 screenshots with simulated data; the sample dashboard is not installed with the theme. Browser chrome is cropped out. The dark desktop screenshot precedes the mobile layout refinements; the light iPhone screenshots precede the window contrast correction, which is not shown in these crops.
 
 ## Português
 

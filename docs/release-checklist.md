@@ -13,8 +13,9 @@
 - [x] Link/badge oficial My Home Assistant; passos exclusivos do GitHub delimitados por marcadores de exclusão do README dentro do Marketplace (HA 2026.12+).
 - [x] Licença MIT aprovada pelo responsável.
 - [x] Capturas reais de desktop e iPhone no README, sem barras do navegador, endereço local ou metadados; modo escuro demonstrado.
-- [ ] Selecionar e recortar capturas reais do modo claro para o README, sem endereço local, barras ou metadados; não simular a aparência.
-- [ ] Revisar todos os arquivos, histórico e configurações antes de tornar o repositório público.
+- [x] Capturas reais do modo claro para o README: desktop e dois recortes do iPhone, sem endereço local, barras do navegador ou metadados pessoais; pixels dos recortes preservados.
+- [x] Revisão inicial dos arquivos textuais atuais e históricos, inventário de imagens, configuração de visibilidade, licença e autoria. Consulte [revisão pré-publicação](validation/pre-publication.md).
+- [ ] Confirmar que o responsável aceita a exposição dos metadados de autoria corporativa no histórico público e aprovar a revisão final antes de mudar a visibilidade.
 - [ ] Obter autorização explícita para mudança de visibilidade e publicação de pré-release v0.0.1.
 
 ## Validação da distribuição
