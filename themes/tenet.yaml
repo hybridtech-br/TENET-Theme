@@ -316,3 +316,4 @@ TENET:
       ha-color-neutral-90: "#D5DEE9"
       ha-color-primary-95: "#EFF8FF"
       ha-color-neutral-95: "#F5F7FA"
+      state-binary_sensor-window-on-color: "#9A6500"
