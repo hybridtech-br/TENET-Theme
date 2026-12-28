@@ -1,0 +1,19 @@
+name: Validate Marketplace theme
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  validate-marketplace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Marketplace validation
+        uses: hacs/action@1ebf01c408f29afcb6406bd431bc98fd8cbb15aa
+        with:
+          category: theme
+          comment: false
