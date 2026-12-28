@@ -2,7 +2,7 @@
 
 Tema claro e escuro para Home Assistant desenvolvido pela **HYBRID Tecnologia Inteligente**.
 
-**v0.1.0 — primeira versão estável do tema, com YAML idêntico ao da v0.0.1 homologada.** [Versões no GitHub](https://github.com/hybridtech-br/TENET-Theme/releases). Instalação e desinstalação da pré-release validadas no Marketplace; atualização entre releases em validação.
+**v0.1.0 — primeira versão estável do tema, com YAML idêntico ao da v0.0.1 homologada.** [Versões no GitHub](https://github.com/hybridtech-br/TENET-Theme/releases). Instalação, atualização da v0.0.1 para v0.1.0 e desinstalação validadas no Marketplace (Core 2026.12.3). [Relatório da versão estável](docs/validation/v0.1.0.md).
 
 [Português](#português) · [English](#english)
 
@@ -39,7 +39,7 @@ Validado no Home Assistant Core 2026.12.3 em navegador de desktop e de iPhone. E
 <!-- ha-marketplace:exclude-start -->
 ### Instalação pelo Marketplace
 
-O Marketplace é nativo do Home Assistant desde 2026.11; não instale o HACS separadamente. O repositório é público e a [pré-release v0.0.1](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.0.1) passou no [validador oficial](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52366718321). A instalação e desinstalação pelo Marketplace foram validadas no Home Assistant Core 2026.12.3.
+O Marketplace é nativo do Home Assistant desde 2026.11; não instale o HACS separadamente. O repositório é público e a [pré-release v0.0.1](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.0.1) passou no [validador oficial](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52366718321). A instalação e desinstalação da v0.0.1 e a atualização para a [v0.1.0 estável](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.1.0) foram validadas no Home Assistant Core 2026.12.3.
 
 Para instalar:
 
@@ -82,7 +82,7 @@ TENET is a native light and dark theme for Home Assistant, developed by **HYBRID
 <!-- ha-marketplace:exclude-start -->
 ### Marketplace install
 
-Marketplace is built into Home Assistant since 2026.11; no separate HACS installation is required. This repository is public. The [v0.0.1 pre-release](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.0.1) passed the [official validation action](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52366718321). Marketplace installation and removal were verified on Home Assistant Core 2026.12.3.
+Marketplace is built into Home Assistant since 2026.11; no separate HACS installation is required. This repository is public. The [v0.0.1 pre-release](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.0.1) passed the [official validation action](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52366718321). Marketplace installation and removal of v0.0.1, and the update to [stable v0.1.0](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.1.0), were verified on Home Assistant Core 2026.12.3.
 
 To install:
 
@@ -108,7 +108,7 @@ Select another theme first. For a Marketplace installation, open **Installed**, 
 
 ## Development / desenvolvimento
 
-`lab/` contém somente o laboratório opt-in de desenvolvimento, com entidades simuladas e um dashboard de validação. **Não instale esses arquivos para utilizar o tema.** Consulte [o relatório de validação](docs/validation/v0.0.1.md) e [o changelog](CHANGELOG.md).
+`lab/` contém somente o laboratório opt-in de desenvolvimento, com entidades simuladas e um dashboard de validação. **Não instale esses arquivos para utilizar o tema.** Consulte os relatórios de validação [v0.0.1](docs/validation/v0.0.1.md) e [v0.1.0](docs/validation/v0.1.0.md) e [o changelog](CHANGELOG.md).
 
 ## License / licença
 

@@ -1,6 +1,6 @@
 # Checklist de distribuição — v0.0.1 / v0.1.0
 
-**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 publicada em 28/12/2026; instalação e remoção pelo Marketplace aprovadas no ambiente de testes; v0.1.0 estável autorizada pelo responsável; publicação condicionada ao resultado da validação oficial do commit final; inclusão no catálogo pendente.
+**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 e versão estável v0.1.0 publicadas; instalação, atualização e remoção pelo Marketplace aprovadas no escopo do ambiente de testes; inclusão no catálogo pendente.
 
 ## Empacotamento e documentação
 
@@ -27,11 +27,11 @@
 - [x] Testar o fluxo de Configurações → Marketplace → Adicionar a partir de link, com autenticação GitHub se solicitada; categoria Tema. A versão v0.0.1 apareceu em Instalar outra versão, sem precisar habilitar o seletor de pré-releases.
 - [x] Verificar instalação do YAML em `/config/themes/tenet/`, recarga, seleção TENET Claro e Escuro, aparência e notificação de atualização. Auto confirmado na etapa manual anterior; não repetido após instalação (YAML idêntico).
 - [x] Testar desinstalação pelo Marketplace, ausência de duplicidade de `tenet.yaml`, preservação do backup e arquivos do laboratório e `ha core check`. Não foi necessário restaurar o tema manual; não foi feito inventário de outros temas.
-- [ ] Validar atualização quando houver uma segunda versão (não criar uma release fictícia para testar).
+- [x] Validar atualização entre releases reais: v0.0.1 → v0.1.0, versão instalada igual à mais recente, SHA-256 idêntico e `ha core check` aprovado. [Relatório v0.1.0](validation/v0.1.0.md).
 
 ## Catálogo comunitário (etapa posterior)
 
-- [ ] Após validação de distribuição e aprovação do responsável, publicar uma release estável completa (não apenas pré-release).
+- [x] Após validação de instalação/remoção e aprovação do responsável, publicar uma release estável completa: [v0.1.0](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.1.0), após [validação oficial aprovada](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52372944788).
 - [ ] Confirmar os requisitos oficiais: repositório público, descrição, tópicos, Issues, README, manifesto, imagens e validação `hacs/action` aprovada sem exclusões.
 - [ ] Preparar fork pessoal de `hacs/default`, branch baseada em `master`, adicionar `hybridtech-br/TENET-Theme` em ordem alfabética à lista JSON `theme` e abrir PR preenchendo o checklist oficial. Aguardar revisão sem solicitar revisão manual; a inclusão pode levar meses.
 - [ ] Confirmar presença efetiva no catálogo antes de declarar o tema listado.
