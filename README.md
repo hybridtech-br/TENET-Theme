@@ -4,6 +4,8 @@ Tema claro e escuro para Home Assistant desenvolvido pela **HYBRID Tecnologia In
 
 **v0.1.0 — primeira versão estável do tema, com YAML idêntico ao da v0.0.1 homologada.** [Versões no GitHub](https://github.com/hybridtech-br/TENET-Theme/releases). Instalação, atualização da v0.0.1 para v0.1.0 e desinstalação validadas no Marketplace (Core 2026.12.3). [Relatório da versão estável](docs/validation/v0.1.0.md).
 
+**Disponível no catálogo comunitário do Marketplace / Available in the Marketplace community catalog.** [Inclusão aprovada / Catalog inclusion approved](https://github.com/hacs/default/pull/17472).
+
 [Português](#português) · [English](#english)
 
 ## Prévia / Preview
@@ -45,14 +47,14 @@ Para instalar:
 
 [![Abrir no Marketplace / Open in Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=hybridtech-br&repository=TENET-Theme&category=theme)
 
-1. Como administrador, abra **Configurações → Marketplace → Adicionar a partir de link**.
+1. Como administrador, abra **Configurações → Marketplace → Explorar**.
 2. Se solicitado, conecte sua conta GitHub pelo fluxo de autorização do dispositivo. Aceite o aviso do Marketplace após lê-lo.
-3. Informe `https://github.com/hybridtech-br/TENET-Theme`. Se necessário, selecione o tipo **Tema (Theme)**.
+3. Pesquise **TENET Theme**. Como alternativa, use **Adicionar a partir de link** com `https://github.com/hybridtech-br/TENET-Theme` e selecione **Tema (Theme)** se solicitado.
 4. Antes de instalar, se houver uma instalação manual anterior, faça backup e mova sua cópia de `tenet.yaml` para fora de `themes/` para não duplicar o tema. Mantenha a configuração de temas habilitada conforme abaixo.
 5. Abra o TENET Theme, confira a versão e selecione **Instalar**. Prefira a versão estável v0.1.0. Se necessário, use o menu de três pontos → **Instalar outra versão**. Pré-releases podem ser habilitadas na integração Marketplace.
 6. O Marketplace instala o tema em `/config/themes/tenet/` e recarrega os temas automaticamente. Abra seu perfil e selecione **TENET → Claro, Escuro ou Auto**.
 
-A [solicitação de inclusão no catálogo comunitário](https://github.com/hacs/default/pull/17472) foi enviada e aguarda análise; não há necessidade de aguardar sua inclusão para instalar a partir do link. Veja a [documentação oficial](https://www.home-assistant.io/integrations/marketplace/).
+A [inclusão no catálogo comunitário](https://github.com/hacs/default/pull/17472) foi aprovada. O ícone de paleta exibido na listagem e no cabeçalho é o padrão do Marketplace para temas no frontend distribuído com o Core 2026.12.3; ele não pode ser personalizado por um tema nessa versão. Veja a [documentação oficial](https://www.home-assistant.io/integrations/marketplace/).
 
 ### Instalação manual
 1. Faça backup da configuração. Crie o diretório `themes` se necessário.
@@ -86,14 +88,14 @@ Marketplace is built into Home Assistant since 2026.11; no separate HACS install
 
 To install:
 
-1. As an administrator, go to **Settings → Marketplace → Add from link**.
+1. As an administrator, go to **Settings → Marketplace → Browse**.
 2. Connect GitHub using device authorization if prompted, and review the Marketplace notice.
-3. Enter `https://github.com/hybridtech-br/TENET-Theme`; choose **Theme** if prompted.
+3. Search for **TENET Theme**. Alternatively, use **Add from link** with `https://github.com/hybridtech-br/TENET-Theme`; choose **Theme** if prompted.
 4. Back up and move any previous manual TENET theme outside the `themes/` directory to avoid duplicate definitions. Keep theme support enabled as described below.
 5. Open TENET Theme, review the version and select **Install**. Prefer stable v0.1.0. If needed, use the three-dot menu → **Install another version**. Pre-releases can be enabled in Marketplace device settings.
 6. Marketplace installs to `/config/themes/tenet/` and reloads themes automatically. Select **TENET → Light, Dark or Auto** in your profile.
 
-The [community catalog submission](https://github.com/hacs/default/pull/17472) is awaiting review; installation from the repository link is available. See the [official documentation](https://www.home-assistant.io/integrations/marketplace/).
+The [community catalog submission](https://github.com/hacs/default/pull/17472) was approved. The palette icon in the listing and header is the Marketplace default for themes in the frontend shipped with Core 2026.12.3; themes cannot customize it in that version. See the [official documentation](https://www.home-assistant.io/integrations/marketplace/).
 
 ### Manual install
 1. Back up your configuration and enable themes by merging `themes: !include_dir_merge_named themes` into the `frontend:` section of `configuration.yaml`. Do not duplicate the section.

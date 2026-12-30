@@ -1,6 +1,6 @@
 # Checklist de distribuição — v0.0.1 / v0.1.0
 
-**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 e versão estável v0.1.0 publicadas; instalação, atualização e remoção pelo Marketplace aprovadas no escopo do ambiente de testes; submissão ao catálogo realizada em 28/12/2026, aguardando validação e revisão dos mantenedores.
+**Status:** repositório público desde 28/12/2026; pré-release v0.0.1 e versão estável v0.1.0 publicadas; instalação, atualização e remoção pelo Marketplace aprovadas no escopo do ambiente de testes; submissão ao catálogo realizada em 28/12/2026, aprovada em 29/12/2026 (horário de Brasília); disponibilidade confirmada em 30/12/2026.
 
 ## Empacotamento e documentação
 
@@ -29,13 +29,17 @@
 - [x] Testar desinstalação pelo Marketplace, ausência de duplicidade de `tenet.yaml`, preservação do backup e arquivos do laboratório e `ha core check`. Não foi necessário restaurar o tema manual; não foi feito inventário de outros temas.
 - [x] Validar atualização entre releases reais: v0.0.1 → v0.1.0, versão instalada igual à mais recente, SHA-256 idêntico e `ha core check` aprovado. [Relatório v0.1.0](validation/v0.1.0.md).
 
-## Catálogo comunitário (etapa posterior)
+## Catálogo comunitário
 
 - [x] Após validação de instalação/remoção e aprovação do responsável, publicar uma release estável completa: [v0.1.0](https://github.com/hybridtech-br/TENET-Theme/releases/tag/v0.1.0), após [validação oficial aprovada](https://github.com/hybridtech-br/TENET-Theme/actions/runs/52372944788).
 - [x] Confirmar os requisitos oficiais: repositório público, descrição, tópicos, Issues, README, manifesto, imagens e validação `hacs/action` aprovada sem exclusões.
 - [x] Preparar fork pessoal de `hacs/default`, branch baseada em `master`, adicionar `hybridtech-br/TENET-Theme` em ordem alfabética à lista JSON `theme` e abrir PR preenchendo o checklist oficial: [PR #17472](https://github.com/hacs/default/pull/17472). Alteração de uma linha, sem remoções, edição pelos mantenedores habilitada, sem solicitação manual de revisão.
-- [ ] Acompanhar os checks e a revisão dos mantenedores. A inclusão pode levar meses.
-- [ ] Confirmar presença efetiva no catálogo antes de declarar o tema listado.
+- [x] Acompanhar a revisão dos mantenedores: PR #17472 incorporado em 30/12/2026 às 00:50 UTC (29/12/2026 às 21:50 em Brasília).
+- [x] Confirmar presença efetiva no catálogo: entrada em [`hacs/default`, lista `theme`](https://github.com/hacs/default/blob/master/theme) e capturas do Marketplace fornecidas pelo responsável em 30/12/2026.
+
+## Identidade visual no catálogo
+
+- [ ] Ícone próprio do TENET na listagem e no cabeçalho do Marketplace: pendente de suporte da plataforma. No frontend 20261125.7 distribuído com Home Assistant Core 2026.12.3 e na branch padrão consultada em 30/12/2026, imagens de marca são carregadas somente para repositórios do tipo `integration` com domínio. Temas usam o ícone `mdiPalette` fixo. Referências: [renderização da listagem](https://github.com/home-assistant/frontend/blob/20261125.7/src/panels/marketplace/tools/repository-icon.ts), [cabeçalho](https://github.com/home-assistant/frontend/blob/20261125.7/src/panels/marketplace/dashboards/ha-marketplace-repository-dashboard.ts), [ícones por tipo](https://github.com/home-assistant/frontend/blob/20261125.7/src/panels/marketplace/tools/type-icon.ts). Não alterar o YAML homologado nem classificar o tema como integração para contornar essa limitação.
 
 ## Referências oficiais
 
