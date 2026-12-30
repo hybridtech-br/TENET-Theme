@@ -1,5 +1,7 @@
 # TENET Theme
 
+![Logo oficial TENET / Official TENET logo](docs/images/tenet-logo.png)
+
 Tema claro e escuro para Home Assistant desenvolvido pela **HYBRID Tecnologia Inteligente**.
 
 **v0.1.0 — primeira versão estável do tema, com YAML idêntico ao da v0.0.1 homologada.** [Versões no GitHub](https://github.com/hybridtech-br/TENET-Theme/releases). Instalação, atualização da v0.0.1 para v0.1.0 e desinstalação validadas no Marketplace (Core 2026.12.3). [Relatório da versão estável](docs/validation/v0.1.0.md).

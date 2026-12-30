@@ -39,6 +39,8 @@
 
 ## Identidade visual no catálogo
 
+- [x] Logo oficial TENET incluída no cabeçalho do README (imagem PNG original, 2172 × 724 pixels, sem alterações). Arquivo: `docs/images/tenet-logo.png`, SHA-256 `30b63958f9a564c12acf41775476d2d2ef687e82c12bdd9be10c7605f7b243e5`. A exibição no Marketplace ainda precisa ser confirmada.
+
 - [ ] Ícone próprio do TENET na listagem e no cabeçalho do Marketplace: pendente de suporte da plataforma. No frontend 20261125.7 distribuído com Home Assistant Core 2026.12.3 e na branch padrão consultada em 30/12/2026, imagens de marca são carregadas somente para repositórios do tipo `integration` com domínio. Temas usam o ícone `mdiPalette` fixo. Referências: [renderização da listagem](https://github.com/home-assistant/frontend/blob/20261125.7/src/panels/marketplace/tools/repository-icon.ts), [cabeçalho](https://github.com/home-assistant/frontend/blob/20261125.7/src/panels/marketplace/dashboards/ha-marketplace-repository-dashboard.ts), [ícones por tipo](https://github.com/home-assistant/frontend/blob/20261125.7/src/panels/marketplace/tools/type-icon.ts). Não alterar o YAML homologado nem classificar o tema como integração para contornar essa limitação.
 
 ## Referências oficiais
