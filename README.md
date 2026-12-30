@@ -4,7 +4,7 @@
 
 Tema claro e escuro para Home Assistant desenvolvido pela **HYBRID Tecnologia Inteligente**.
 
-**v0.1.0 — primeira versão estável do tema, com YAML idêntico ao da v0.0.1 homologada.** [Versões no GitHub](https://github.com/hybridtech-br/TENET-Theme/releases). Instalação, atualização da v0.0.1 para v0.1.0 e desinstalação validadas no Marketplace (Core 2026.12.3). [Relatório da versão estável](docs/validation/v0.1.0.md).
+**v0.1.1 — atualização documental: logo oficial e instruções do catálogo; YAML idêntico ao da v0.1.0 homologada.** [Versões no GitHub](https://github.com/hybridtech-br/TENET-Theme/releases). Instalação, atualização da v0.0.1 para v0.1.0 e desinstalação validadas no Marketplace (Core 2026.12.3). [Relatório da versão estável](docs/validation/v0.1.0.md).
 
 **Disponível no catálogo comunitário do Marketplace / Available in the Marketplace community catalog.** [Inclusão aprovada / Catalog inclusion approved](https://github.com/hacs/default/pull/17472).
 
@@ -53,7 +53,7 @@ Para instalar:
 2. Se solicitado, conecte sua conta GitHub pelo fluxo de autorização do dispositivo. Aceite o aviso do Marketplace após lê-lo.
 3. Pesquise **TENET Theme**. Como alternativa, use **Adicionar a partir de link** com `https://github.com/hybridtech-br/TENET-Theme` e selecione **Tema (Theme)** se solicitado.
 4. Antes de instalar, se houver uma instalação manual anterior, faça backup e mova sua cópia de `tenet.yaml` para fora de `themes/` para não duplicar o tema. Mantenha a configuração de temas habilitada conforme abaixo.
-5. Abra o TENET Theme, confira a versão e selecione **Instalar**. Prefira a versão estável v0.1.0. Se necessário, use o menu de três pontos → **Instalar outra versão**. Pré-releases podem ser habilitadas na integração Marketplace.
+5. Abra o TENET Theme, confira a versão e selecione **Instalar**. Prefira a versão estável mais recente (v0.1.1). Se necessário, use o menu de três pontos → **Instalar outra versão**. Pré-releases podem ser habilitadas na integração Marketplace.
 6. O Marketplace instala o tema em `/config/themes/tenet/` e recarrega os temas automaticamente. Abra seu perfil e selecione **TENET → Claro, Escuro ou Auto**.
 
 A [inclusão no catálogo comunitário](https://github.com/hacs/default/pull/17472) foi aprovada. O ícone de paleta exibido na listagem e no cabeçalho é o padrão do Marketplace para temas no frontend distribuído com o Core 2026.12.3; ele não pode ser personalizado por um tema nessa versão. Veja a [documentação oficial](https://www.home-assistant.io/integrations/marketplace/).
@@ -81,7 +81,7 @@ Selecione outro tema no perfil. Se instalado pelo Marketplace, abra a aba **Inst
 
 TENET is a native light and dark theme for Home Assistant, developed by **HYBRID Tecnologia Inteligente**. It changes the UI appearance without creating dashboards or entities and has no custom card, external font, or JavaScript dependency.
 
-**v0.1.0** preserves the exact YAML validated in v0.0.1 on Home Assistant Core 2026.12.3 in desktop and iPhone web browsers. Earlier releases, Android and native mobile apps have not been tested. Light and dark modes; automatic switching was confirmed on Windows.
+**v0.1.1** is a documentation-only update, preserving the exact YAML of v0.1.0 validated in v0.0.1 on Home Assistant Core 2026.12.3 in desktop and iPhone web browsers. Earlier releases, Android and native mobile apps have not been tested. Light and dark modes; automatic switching was confirmed on Windows.
 
 <!-- ha-marketplace:exclude-start -->
 ### Marketplace install
@@ -94,7 +94,7 @@ To install:
 2. Connect GitHub using device authorization if prompted, and review the Marketplace notice.
 3. Search for **TENET Theme**. Alternatively, use **Add from link** with `https://github.com/hybridtech-br/TENET-Theme`; choose **Theme** if prompted.
 4. Back up and move any previous manual TENET theme outside the `themes/` directory to avoid duplicate definitions. Keep theme support enabled as described below.
-5. Open TENET Theme, review the version and select **Install**. Prefer stable v0.1.0. If needed, use the three-dot menu → **Install another version**. Pre-releases can be enabled in Marketplace device settings.
+5. Open TENET Theme, review the version and select **Install**. Prefer the latest stable version (v0.1.1). If needed, use the three-dot menu → **Install another version**. Pre-releases can be enabled in Marketplace device settings.
 6. Marketplace installs to `/config/themes/tenet/` and reloads themes automatically. Select **TENET → Light, Dark or Auto** in your profile.
 
 The [community catalog submission](https://github.com/hacs/default/pull/17472) was approved. The palette icon in the listing and header is the Marketplace default for themes in the frontend shipped with Core 2026.12.3; themes cannot customize it in that version. See the [official documentation](https://www.home-assistant.io/integrations/marketplace/).

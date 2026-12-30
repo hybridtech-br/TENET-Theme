@@ -43,6 +43,9 @@
 
 - [ ] Ícone próprio do TENET na listagem e no cabeçalho do Marketplace: pendente de suporte da plataforma. No frontend 20261125.7 distribuído com Home Assistant Core 2026.12.3 e na branch padrão consultada em 30/12/2026, imagens de marca são carregadas somente para repositórios do tipo `integration` com domínio. Temas usam o ícone `mdiPalette` fixo. Referências: [renderização da listagem](https://github.com/home-assistant/frontend/blob/20261125.7/src/panels/marketplace/tools/repository-icon.ts), [cabeçalho](https://github.com/home-assistant/frontend/blob/20261125.7/src/panels/marketplace/dashboards/ha-marketplace-repository-dashboard.ts), [ícones por tipo](https://github.com/home-assistant/frontend/blob/20261125.7/src/panels/marketplace/tools/type-icon.ts). Não alterar o YAML homologado nem classificar o tema como integração para contornar essa limitação.
 
+- [x] Solicitação de suporte a ícones personalizados para temas publicada na categoria Marketplace: [Discussion #6161](https://github.com/orgs/home-assistant/discussions/6161). A proposta prevê imagens PNG opcionais, validadas e fallback para o ícone padrão. A implementação depende dos mantenedores.
+- [x] Atualização exclusivamente documental v0.1.1 autorizada em 30/12/2026. Comparação da v0.1.0 com a branch contendo a logo confirma o mesmo blob Git do YAML (`a2121e8646c20aa2d4ae2a585e76a53c7a088aea`), sem alterações em `hacs.json`, `themes/` ou `lab/`. Validação visual no Marketplace pendente.
+
 ## Referências oficiais
 
 - [Marketplace — instalação e uso](https://www.home-assistant.io/integrations/marketplace/)

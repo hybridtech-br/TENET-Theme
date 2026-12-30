@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.1 — atualização exclusivamente documental (2026-12-30)
+
+- Logo oficial TENET original no README, exibida na descrição do repositório pelo Marketplace após sincronização/atualização.
+- Instruções de instalação pelo catálogo comunitário e documentação bilíngue atualizadas.
+- YAML `themes/tenet.yaml` e manifesto `hacs.json` idênticos aos da v0.1.0; nenhuma alteração na aparência, dependências, requisitos ou comportamento.
+- Solicitação de ícones próprios de temas publicada em [Home Assistant Discussions #6161](https://github.com/orgs/home-assistant/discussions/6161); suporte ainda não implementado.
+- Validação visual do novo README no Marketplace pendente. Os testes funcionais da v0.1.0 não foram repetidos: os arquivos instaláveis permanecem idênticos.
+
 ## v0.1.0 — primeira versão estável (2026-12-28)
 
 - Consolidação da distribuição inicial após os testes de instalação e desinstalação da v0.0.1 via Marketplace.
